@@ -1,5 +1,5 @@
 <a href="#">
-    <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=f3f6f4&height=120&section=header" />
+    <img width="100%" src="https://profilekit.vercel.app/api/matrix?width=1000&height=120&color=00ff41&density=1.2&speed=1" />
 </a>
 
 ```js
