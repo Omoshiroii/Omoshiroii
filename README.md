@@ -125,17 +125,15 @@ done
 ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
 
 &nbsp;
-
-## `$ ./arcade --play`
-
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Omoshiroii/Omoshiroii/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Omoshiroii/Omoshiroii/output/pacman-contribution-graph.svg">
-    <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/Omoshiroii/Omoshiroii/output/pacman-contribution-graph.svg">
-</picture>
-
-`every commit is a pellet. the ghosts are chasing.`
-
+ 
+## `$ ./status --live`
+ 
+<div align="center">
+<a href="#">
+    <img alt="typing status" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=00FF41&center=true&vCenter=true&width=700&height=60&lines=%24+whoami;Taha+aka+Omoshiroii;CS+%26+Networks+Engineering+student;while+curious%3A+dig_deeper%28%29;student%2C+yet+open+for+challenges" />
+</a>
+</div>
+ 
 &nbsp;
 
 ## `$ fortune`
